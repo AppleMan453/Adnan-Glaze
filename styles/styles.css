@@ -14,10 +14,27 @@ h1 {
   color: lightcoral;
   text-align: left;
   font-size: 20px;
-  height: 10px;  
+  height: 10px;
   
 }
 
 #him {
+  float:right ;
+  width: 500px;
+  height: 500px;
+}
+#hell {
+  float: left;
+  margin-top : 100px;
+  width: 100px;
+  height: 50px;
+  
+}
+#heaven {
   float: right;
+  margin-top : 100px;
+  margin-right: 50px;
+  width: 100px;
+  height: 50px;
+
 }
