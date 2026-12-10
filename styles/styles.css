@@ -1,0 +1,23 @@
+h1 {
+  text-align: center;
+  height: 100px;
+
+}
+
+#intro_title {
+   color: darkred;
+   text-align: left;
+   font-size: 30px;
+   height: 50px;
+}
+#intro {
+  color: lightcoral;
+  text-align: left;
+  font-size: 20px;
+  height: 10px;  
+  
+}
+
+#him {
+  float: right;
+}
